@@ -1,0 +1,260 @@
+* {
+margin: 0;
+
+transition: 0.5s;
+
+}
+
+
+header {
+text-align: center;
+padding: 0;
+position: sticky;
+font-weight: 1300;
+ box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1);
+ background-color: white ;
+ padding: 8px 16px;
+ letter-spacing: 70px;
+ margin: 0%;
+}
+
+
+header .nav-btn a:hover {
+    color: #d3a226;
+}
+
+header .nav-link a:hover {
+    color: #d39b0d;
+}
+
+
+
+ul {list-style: none;
+    padding: 0%;
+    gap: 40px;
+    font-weight: 1300;
+    
+}
+
+.nav-btn {display: inline-block;
+    width: 4.5%;
+    vertical-align: middle;
+    font-weight: 800;
+}
+
+.logo {
+width: 20%;
+vertical-align: middle;
+
+}
+
+.nav-img img {
+    width: 66px;
+    height: 77px;
+}
+
+body  {
+font-family: "roboto", sans-serif;
+}
+
+.nav-link {
+font-size: 13px;
+text-decoration: none;
+color: black;
+font-weight: 500;
+letter-spacing: 2px;
+}
+
+#sec01 {
+background-image: url("header-bg.png");
+height: 78vh;
+background-size: contain;
+background-position: center;
+background-repeat: no-repeat;   
+position: relative;
+margin: 0;
+}
+
+#roof  {
+position: absolute;
+top: 50%;  
+text-align: center ;
+left: 50%;
+transform: translate(-50%, -50%);
+}
+
+#roof p {
+    font-family: "playfair display", serif;
+    font-size: 72px;
+    font-weight: 500;
+    letter-spacing: 10.8px;
+    color: white;
+    text-transform: uppercase;
+}
+
+#roof span {
+    font-family: "roboto",sans-serif;
+    font-size: 15px;
+    font-weight: 700;
+    color: white;
+    text-transform: uppercase;
+    top: 40px;
+
+
+
+
+}
+
+
+hr{
+    border: 0;
+    border-bottom: solid 0.5px rgb(255, 255, 255);
+    margin: 16px 0;
+}
+
+#roof h1 {
+    font-size: 24px;
+    font-weight: 400;
+    color: white;
+    text-transform: uppercase;
+    line-height: 1.7;
+    padding: 8px 0;
+}
+
+
+#cardapio
+{
+ height: 1175px;
+ width: 70%;
+    margin: auto; 
+}
+
+#direitoart {
+
+    position: absolute;
+    right: 300px;
+    top: 838px;
+    width: 635px;
+    height: 900px;
+    margin: auto;
+    display: inline-block;
+    background-color: #faf5f0;
+    z-index: -1;
+
+}
+
+#direito {
+font-family: "playfair display", serif;
+color: black;
+margin-bottom: 0;
+margin-top: 0;
+font-weight: normal;
+font-size: 18px;
+position: absolute;
+right: 135px;
+top: 30px;
+text-align: center;
+line-height: normal;
+display: inline-block;    
+}
+
+div p {
+    color: rgb(131, 131, 131);
+    font-size: 14px;
+    ;
+}
+
+
+#esquerdo h1{
+    font-family: "Times New Roman", sans-serif;
+    color: rgb(0, 0, 0);
+    margin-bottom: 0;
+    margin-top: 0;
+    font-size: 60px;
+    font-weight: 6;
+    right: 135px;
+    left: 5px;
+    text-align: left;
+    position: relative;
+    line-height: normal;
+    display: inline-block;   
+    letter-spacing: 7px; 
+    }
+
+
+#esquerdo {
+    font-family: "playfair display", sans-serif;
+    color: rgb(100, 99, 99);
+    margin-bottom: 0;
+    margin-top: 0;
+    font-weight: normal;
+    font-size: 20px;
+    right: 135px;
+    left: 10px;
+    top: 300px;
+    text-align: left;
+    position: relative;
+    line-height: normal;
+    display: inline-block;    
+    }
+    
+    #textto {
+
+        font-size: 15px;
+        color: gray;
+    }
+
+    #butao {
+        background-color: #f1daa0;
+        width: 210px;
+        height: 45px;
+        color: rgb(255, 255, 255);
+        text-align: center;
+    }
+
+    #butao:hover {
+        background-color: rgb(255, 255, 255);
+        border-style:solid; 
+        border-color: #ead6a4;
+        color: #fce7b0;
+
+    }
+
+    #triangulin {
+
+        position: fixed;
+        top: 410px;
+        left: 0;
+    }
+
+    #otro-triangulin {
+
+        position: fixed;
+        top: 410px;
+        right: 0px;
+    }
+
+    #img1 {
+        position: absolute;
+        top: 1600px;
+        left: 340px;
+    }
+
+    #img1:hover {
+        transform: scale(1.05);
+        transition: transform 0.3s ease;
+        box-shadow: 0 4px 8px rgba(0, 0, 0, 1.78);
+    }
+
+
+    #feijão {
+        position: absolute;
+        top: 2300px;
+        left: 980px;
+    }
+
+    #feijão:hover {
+        transform: scale(1.05);
+        transition: transform 0.3s ease;
+        box-shadow: 0 4px 8px rgba(0, 0, 0, 1.78);
+    }
